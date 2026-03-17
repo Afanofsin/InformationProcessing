@@ -1,0 +1,14 @@
+C:\Users\Admin\source\repos\InformationProcessing\Haffman\Haffman\bin\Debug\net8.0\Haffman.exe
+C:\Users\Admin\source\repos\InformationProcessing\Haffman\Haffman\bin\Debug\net8.0\Haffman.deps.json
+C:\Users\Admin\source\repos\InformationProcessing\Haffman\Haffman\bin\Debug\net8.0\Haffman.runtimeconfig.json
+C:\Users\Admin\source\repos\InformationProcessing\Haffman\Haffman\bin\Debug\net8.0\Haffman.dll
+C:\Users\Admin\source\repos\InformationProcessing\Haffman\Haffman\bin\Debug\net8.0\Haffman.pdb
+C:\Users\Admin\source\repos\InformationProcessing\Haffman\Haffman\obj\Debug\net8.0\Haffman.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\source\repos\InformationProcessing\Haffman\Haffman\obj\Debug\net8.0\Haffman.AssemblyInfoInputs.cache
+C:\Users\Admin\source\repos\InformationProcessing\Haffman\Haffman\obj\Debug\net8.0\Haffman.AssemblyInfo.cs
+C:\Users\Admin\source\repos\InformationProcessing\Haffman\Haffman\obj\Debug\net8.0\Haffman.csproj.CoreCompileInputs.cache
+C:\Users\Admin\source\repos\InformationProcessing\Haffman\Haffman\obj\Debug\net8.0\Haffman.dll
+C:\Users\Admin\source\repos\InformationProcessing\Haffman\Haffman\obj\Debug\net8.0\refint\Haffman.dll
+C:\Users\Admin\source\repos\InformationProcessing\Haffman\Haffman\obj\Debug\net8.0\Haffman.pdb
+C:\Users\Admin\source\repos\InformationProcessing\Haffman\Haffman\obj\Debug\net8.0\Haffman.genruntimeconfig.cache
+C:\Users\Admin\source\repos\InformationProcessing\Haffman\Haffman\obj\Debug\net8.0\ref\Haffman.dll

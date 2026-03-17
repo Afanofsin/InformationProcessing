@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin\\source\\repos\\InformationProcessing\\Haffman\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{23AE5987-D984-4E84-AFCC-E3F42DD83A0A}|Haffman\\Haffman.csproj|c:\\users\\admin\\source\\repos\\informationprocessing\\haffman\\haffman\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23AE5987-D984-4E84-AFCC-E3F42DD83A0A}|Haffman\\Haffman.csproj|solutionrelative:haffman\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\InformationProcessing\\Haffman\\Haffman\\Program.cs",
+              "RelativeDocumentMoniker": "Haffman\\Program.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\InformationProcessing\\Haffman\\Haffman\\Program.cs",
+              "RelativeToolTip": "Haffman\\Program.cs",
+              "ViewState": "AgIAAGYAAAAAAAAAAAAAAHcAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T14:18:58.011Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
