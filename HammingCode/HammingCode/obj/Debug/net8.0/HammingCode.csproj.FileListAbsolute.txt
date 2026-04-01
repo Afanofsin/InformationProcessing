@@ -1,0 +1,15 @@
+C:\Users\Admin\source\repos\InformationProcessing\HammingCode\HammingCode\bin\Debug\net8.0\HammingCode.exe
+C:\Users\Admin\source\repos\InformationProcessing\HammingCode\HammingCode\bin\Debug\net8.0\HammingCode.deps.json
+C:\Users\Admin\source\repos\InformationProcessing\HammingCode\HammingCode\bin\Debug\net8.0\HammingCode.runtimeconfig.json
+C:\Users\Admin\source\repos\InformationProcessing\HammingCode\HammingCode\bin\Debug\net8.0\HammingCode.dll
+C:\Users\Admin\source\repos\InformationProcessing\HammingCode\HammingCode\bin\Debug\net8.0\HammingCode.pdb
+C:\Users\Admin\source\repos\InformationProcessing\HammingCode\HammingCode\obj\Debug\net8.0\HammingCode.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\source\repos\InformationProcessing\HammingCode\HammingCode\obj\Debug\net8.0\HammingCode.AssemblyInfoInputs.cache
+C:\Users\Admin\source\repos\InformationProcessing\HammingCode\HammingCode\obj\Debug\net8.0\HammingCode.AssemblyInfo.cs
+C:\Users\Admin\source\repos\InformationProcessing\HammingCode\HammingCode\obj\Debug\net8.0\HammingCode.csproj.CoreCompileInputs.cache
+C:\Users\Admin\source\repos\InformationProcessing\HammingCode\HammingCode\obj\Debug\net8.0\HammingCode.sourcelink.json
+C:\Users\Admin\source\repos\InformationProcessing\HammingCode\HammingCode\obj\Debug\net8.0\HammingCode.dll
+C:\Users\Admin\source\repos\InformationProcessing\HammingCode\HammingCode\obj\Debug\net8.0\refint\HammingCode.dll
+C:\Users\Admin\source\repos\InformationProcessing\HammingCode\HammingCode\obj\Debug\net8.0\HammingCode.pdb
+C:\Users\Admin\source\repos\InformationProcessing\HammingCode\HammingCode\obj\Debug\net8.0\HammingCode.genruntimeconfig.cache
+C:\Users\Admin\source\repos\InformationProcessing\HammingCode\HammingCode\obj\Debug\net8.0\ref\HammingCode.dll
