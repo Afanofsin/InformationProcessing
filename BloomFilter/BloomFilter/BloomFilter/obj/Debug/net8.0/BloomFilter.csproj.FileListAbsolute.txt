@@ -1,0 +1,15 @@
+C:\Users\Admin\source\repos\InformationProcessing\BloomFilter\BloomFilter\BloomFilter\bin\Debug\net8.0\BloomFilter.exe
+C:\Users\Admin\source\repos\InformationProcessing\BloomFilter\BloomFilter\BloomFilter\bin\Debug\net8.0\BloomFilter.deps.json
+C:\Users\Admin\source\repos\InformationProcessing\BloomFilter\BloomFilter\BloomFilter\bin\Debug\net8.0\BloomFilter.runtimeconfig.json
+C:\Users\Admin\source\repos\InformationProcessing\BloomFilter\BloomFilter\BloomFilter\bin\Debug\net8.0\BloomFilter.dll
+C:\Users\Admin\source\repos\InformationProcessing\BloomFilter\BloomFilter\BloomFilter\bin\Debug\net8.0\BloomFilter.pdb
+C:\Users\Admin\source\repos\InformationProcessing\BloomFilter\BloomFilter\BloomFilter\obj\Debug\net8.0\BloomFilter.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\source\repos\InformationProcessing\BloomFilter\BloomFilter\BloomFilter\obj\Debug\net8.0\BloomFilter.AssemblyInfoInputs.cache
+C:\Users\Admin\source\repos\InformationProcessing\BloomFilter\BloomFilter\BloomFilter\obj\Debug\net8.0\BloomFilter.AssemblyInfo.cs
+C:\Users\Admin\source\repos\InformationProcessing\BloomFilter\BloomFilter\BloomFilter\obj\Debug\net8.0\BloomFilter.csproj.CoreCompileInputs.cache
+C:\Users\Admin\source\repos\InformationProcessing\BloomFilter\BloomFilter\BloomFilter\obj\Debug\net8.0\BloomFilter.sourcelink.json
+C:\Users\Admin\source\repos\InformationProcessing\BloomFilter\BloomFilter\BloomFilter\obj\Debug\net8.0\BloomFilter.dll
+C:\Users\Admin\source\repos\InformationProcessing\BloomFilter\BloomFilter\BloomFilter\obj\Debug\net8.0\refint\BloomFilter.dll
+C:\Users\Admin\source\repos\InformationProcessing\BloomFilter\BloomFilter\BloomFilter\obj\Debug\net8.0\BloomFilter.pdb
+C:\Users\Admin\source\repos\InformationProcessing\BloomFilter\BloomFilter\BloomFilter\obj\Debug\net8.0\BloomFilter.genruntimeconfig.cache
+C:\Users\Admin\source\repos\InformationProcessing\BloomFilter\BloomFilter\BloomFilter\obj\Debug\net8.0\ref\BloomFilter.dll
